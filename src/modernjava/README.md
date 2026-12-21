@@ -4,9 +4,14 @@ This folder adds short, practical topics to help students get familiar with mode
 
 ## Why LTS?
 
-- Java 17 and Java 21 are Long-Term Support (LTS) releases.
-- Java 25 is a non-LTS release (shorter support window).
+- Java 17, Java 21 and Java 25 are Long-Term Support (LTS) releases.
 - In industry, LTS is often chosen for stability and long-term updates.
+
+## Java versions at a glance
+
+We use Java 21 in this course. Find it in the timeline below. Which features were already available in Java 8?
+
+![Selected Java releases from Java 8 to Java 27, with release years and key features](./java-versions.jpg)
 
 ## Topics Covered
 
